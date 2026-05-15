@@ -1,85 +1,66 @@
-# zestx88-tools
-Ferramenta de OSINT e rede para terminal - IP, rastreamento e dispositivos Wi-Fi
-🚀 Como Usar - Zestx88 Tools
-Requisitos
+# Zestx88 Tools v1.1
 
-Python 3.8 ou superior
-Conexão com internet (para IP público e rastreamento)
+Ferramenta de rede e OSINT para terminal com interface hacker-style.
 
+![Banner](https://i.imgur.com/placeholder.png)
 
-1. Windows
-Instalação:
+## Funcionalidades
 
-Baixe e instale o Python em: python.org
-Abra o Prompt de Comando como Administrador
-Instale as bibliotecas necessárias:
+- Mostrar IP Local e Público
+- Rastreamento de IP / Domínio
+- Ver dispositivos conectados na rede Wi-Fi
+- Scanner de Redes Wi-Fi próximas (nova função)
+- Interface colorida e fácil de usar
 
-Bashpip install colorama requests
+---
 
-Coloque o arquivo zestx88.py em uma pasta fácil (ex: Desktop)
+## 🚀 Como Usar
 
-Como rodar:
-Bashcd Desktop
+### 1. Instalar Dependências
+
+```bash
+pip install colorama requests
+
+2. Executar o Programa
+No Windows:
 python zestx88.py
-Importante: Rode sempre como Administrador para a função de dispositivos Wi-Fi funcionar melhor.
 
-2. Linux (Ubuntu, Kali, Debian, etc)
-Instalação:
-Bash# Atualizar pacotes
-sudo apt update && sudo apt upgrade -y
+no linux
+sudo python3 zestx88.py
 
-# Instalar Python e dependências
-sudo apt install python3 python3-pip -y
-
-# Instalar bibliotecas
-pip3 install colorama requests
-Como rodar:
-Bashcd /caminho/para/o/projeto
-python3 zestx88.py
-Para melhor resultado no scan de dispositivos:
-Bashsudo python3 zestx88.py
-
-3. Termux (Android)
-Instalação passo a passo:
-
-Abra o Termux e atualize:
-
-Bashpkg update && pkg upgrade -y
-
-Instale o Python:
-
-Bashpkg install python -y
-
-Instale as bibliotecas:
-
-Bashpip install colorama requests
-
-Instale ferramentas extras para scan de rede:
-
-Bashpkg install arp-scan net-tools -y
-Como rodar:
-Bashcd $HOME/zestx88-tools
+no termux
+pkg install python
+pip install colorama requests
 python zestx88.py
-Dicas importantes no Termux:
-
-Para o scan de dispositivos Wi-Fi funcionar melhor, use:Bashtermux-wake-lock
-sudo python zestx88.py
-O Termux precisa de permissão de localização às vezes (conceda nas configurações do Android).
 
 
-Como clonar direto do GitHub (Todos os sistemas)
-Bashgit clone https://github.com/SEU_USUARIO/zestx88-tools.git
+tabela
+Número,Função
+1,Mostrar meu IP (Local + Público)
+2,Rastrear IP ou Domínio
+3,Ver dispositivos conectados no Wi-Fi
+4,Scanner de Redes Wi-Fi próximas
+5,Limpar tela
+0,Sair
+
+como instalar
+git clone https://github.com/SEU_USUARIO/zestx88-tools.git
 cd zestx88-tools
-Depois instale as dependências conforme o sistema acima.
-
-Funcionalidades e Avisos
-
+pip install colorama requests
+python zestx88.py
 
 
+---
 
+### Como usar:
+1. No seu repositório do GitHub, clique em **Add file** → **Create new file**
+2. Nomeie o arquivo como: `README.md`
+3. Cole todo o conteúdo acima
+4. Clique em **Commit changes**
 
+Pronto! Seu repositório vai ficar bonito e profissional.
 
-
+Quer que eu mude alguma coisa no README (adicionar aviso, mudar cores, etc)?
 
 
 
